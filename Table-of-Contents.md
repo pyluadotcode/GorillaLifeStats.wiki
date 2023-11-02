@@ -1,10 +1,10 @@
 Welcome to the HealthLib wiki!
 
-Utilities:
+Utilities: \
 Getting the Health. \
 Setting base Health. \
 \
-Modifying Health:
+Modifying Health: \
 Adding Health \
 Subtracting Health \
 Setting Health 
