@@ -1,16 +1,11 @@
 Welcome to the HealthLib wiki!
 
 Utilities:
-
-Getting the health.
-
-Setting base health. 
+Getting the Health.
+Setting base Health. 
 
 Modifying Health:
-
-Adding health
-
+Adding Health
 Subtracting Health
-
 Setting Health
 
