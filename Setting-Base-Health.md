@@ -3,7 +3,7 @@ it is used like this
 \
 `
         void Start()
-        { \
+        {
            setBaseHealth(150);
         }
 `
