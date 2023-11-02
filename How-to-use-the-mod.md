@@ -7,7 +7,7 @@ There are 3 main ways to modify health, using addHealth(int), removeHealth(int),
 
 addHealth, adds health \
 setHealth, sets the health \
-removeHealth, subtracts health \
+removeHealth, subtracts health
 
 ***
 There is a way to get the health, using getHealth(), which will return the health integer. 
